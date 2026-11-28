@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>空槍の回廊</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game">
+    <canvas id="battle" width="960" height="540" aria-label="ターン制弾幕ゲーム"></canvas>
+    <div id="hud">
+      <div class="hpbox"><span id="playerName">プレイヤー</span><div class="bar"><i id="hpBar"></i></div><b id="hpText">40 / 40</b></div>
+      <div class="hpbox boss"><span id="bossName">虚空の教導者</span><div class="bar"><i id="bossBar"></i></div></div>
+    </div>
+    <section id="message" aria-live="polite"></section>
+    <nav id="menu"></nav>
+    <div id="touch"><button data-key="left">◀</button><button data-key="up">▲</button><button data-key="down">▼</button><button data-key="right">▶</button></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
